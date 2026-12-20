@@ -1,0 +1,8 @@
+# scikit-learn must stay <= 1.7.x: newer versions change StratifiedGroupKFold
+# fold assignment, so the Train/Test split and reported numbers will differ.
+scikit-learn==1.6.1
+xgboost>=2.0
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+joblib>=1.3
